@@ -6,3 +6,4 @@
 src/temp/
 src/config/keys.yaml
 src/config/session.json
+.venv
